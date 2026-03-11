@@ -1,13 +1,10 @@
-﻿# Password Generator
+# Password Generator
 # modified from: https://www.itprotoday.com/powershell/powershell-how-to-generate-a-random-password-revised-script-
-$iconPath = "C:\users\kwillis\desktop\tbi-1.ico"
+$iconPath = "C:\path\to\icon\r.ico"
 #Set this to the folder where the word lists are located.
-$WordListLocation = "C:\users\kwillis\desktop\"
+$WordListLocation = "C:\path\to\wordlists"
 
-
-<#
-
-Character Set Codes
+<#  -- Character Set Codes --
 1               Phonectic Alphabet
 2               7,000 Word List
 3               PGP List
@@ -120,7 +117,6 @@ $OutputBox.MultiLine = $True
 $OutputBox.Font = "Arial,22"
 $OutputBox.Text = "Click Generate"
 $Form.Controls.Add($OutputBox)
-
 
 $Form.Add_Shown({$Form.Activate()})
 [void] $Form.ShowDialog()
